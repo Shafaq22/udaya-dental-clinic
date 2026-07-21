@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Udaya Children &amp; Dental Hospital | Mahabubnagar</title>
+  <meta name="description" content="Udaya Children & Dental Hospital in New Town, Mahabubnagar — 24-hour pediatric and dental care led by Dr. L. Udaysree Chauhan. Call 8181080108." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/3d-effects.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+    // Apply saved theme before paint to avoid flash of wrong mode
+    (function () {
+      try {
+        var t = localStorage.getItem("udaya-theme") || "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">U</span>
+        <span class="brand-text">Udaya<small>Children &amp; Dental Hospital</small></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#timings">Timings</a>
+        <a href="#location">Location</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="nav-cta">Call Now</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode" title="Toggle light / dark mode">
+        <span class="theme-icon">🌙</span>
+        <span class="theme-text">Dark Mode</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero has-3d-perspective" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="https://images.jdmagicbox.com/comp/mahabubnagar/l1/9999p8542.8542.211026174606.l7l1/catalogue/udaya-children-and-dental-hospital-new-town-mahabubnagar-children-hospitals-d1e74adk1y.jpg">
+      <source src="images/UD1.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy tilt-card">
+        <h1 class="layer-depth-2">Gentle Care for Your<br><span class="accent">Little Ones &amp; Smiles</span></h1>
+        <p class="hero-sub layer-depth-1">
+          Udaya Children &amp; Dental Hospital brings compassionate pediatric and advanced dental
+          care to families in Mahabubnagar — round the clock, every day of the year.
+        </p>
+        <div class="hero-actions layer-depth-2">
+          <a href="tel:8181080108" class="btn btn-primary">📞 Call 8181080108</a>
+          <a href="#treatments" class="btn btn-ghost">View Treatments</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT THE DOCTOR ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About the Doctor</span>
+        <h2>Compassionate Care, Clinical Excellence</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo tilt-card">
+          <img src="images/about-doctor.png" alt="Dr. L. Udaysree Chauhan performing dental procedure" loading="lazy" />
+          <div class="about-photo-badge layer-depth-3">🏥 Since 2021</div>
+        </div>
+        <div class="about-text">
+          <p>
+            <strong>Dr. L. Udaysree Chauhan</strong>, Director of Udaya Children &amp; Dental Hospital,
+            leads a dedicated team focused on pediatric and dental wellness. Known for being patient,
+            gentle, and thorough, she takes the time to explain every treatment in detail so families
+            feel informed and at ease.
+          </p>
+          <p>
+            The hospital is a premier healthcare facility offering a wide range of specialized treatments —
+            from 24-hour emergency dental care and consultations to pediatric viral fever management and
+            advanced maxillofacial procedures — all delivered in a child-friendly, accessible environment.
+          </p>
+          <div class="about-points">
+            <div class="point"><span>👶</span><div><h4>Child-Friendly</h4><p>A calm, welcoming space designed for kids.</p></div></div>
+            <div class="point"><span>🦷</span><div><h4>Expert Dental</h4><p>Root canals, implants, prosthodontics &amp; more.</p></div></div>
+            <div class="point"><span>🕐</span><div><h4>24-Hour Service</h4><p>Round-the-clock emergency care, every day.</p></div></div>
+            <div class="point"><span>♿</span><div><h4>Accessible</h4><p>Wheelchair-accessible car parking on site.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TREATMENTS ===== -->
+  <section class="section section-alt" id="treatments">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Treatments</span>
+        <h2>Specialized Services We Offer</h2>
+        <p class="section-sub">Comprehensive pediatric and dental care under one roof.</p>
+      </div>
+      <div class="cards-grid" id="treatmentsGrid"><!-- injected by JS --></div>
+    </div>
+  </section>
+
+  <!-- ===== CLINIC GALLERY ===== -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Clinic Gallery</span>
+        <h2>Take a Look Inside</h2>
+        <p class="section-sub">A clean, modern, and welcoming space for your family.</p>
+      </div>
+    </div>
+    <div class="gallery-marquee-wrap">
+      <div class="gallery-marquee-track" id="galleryTrack"><!-- injected by JS --></div>
+    </div>
+  </section>
+
+  <!-- ===== CLINIC TIMINGS ===== -->
+  <section class="section section-alt" id="timings">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Clinic Timings</span>
+        <h2>We're Always Open for You</h2>
+      </div>
+      <div class="timings-wrap">
+        <div class="timings-card">
+          <div class="timings-open">
+            <span class="dot"></span> Open 24 Hours · All 7 Days
+          </div>
+          <ul class="timings-list" id="timingsList"><!-- injected by JS --></ul>
+          <p class="timings-note">🚨 Dental emergencies? Call us any time — day or night.</p>
+        </div>
+        <div class="timings-side">
+          <div class="info-pill">📞 <a href="tel:8181080108">8181080108</a></div>
+          <div class="info-pill">📍 New Town, Mahabubnagar</div>
+          <div class="info-pill">💳 Cash · Net Banking · Paytm · PhonePe</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATION & MAP ===== -->
+  <section class="section" id="location">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Location</span>
+        <h2>Find Us Easily</h2>
+      </div>
+      <div class="location-grid">
+        <div class="location-info">
+          <h3>Udaya Children &amp; Dental Hospital</h3>
+          <p class="addr">New Town, Near Beside Hashmi Enterprises,<br>Opposite Susrutha People Hospital Street,<br>Mahabubnagar, Telangana – 509001</p>
+          <ul class="location-links">
+            <li><a href="https://www.google.com/maps/search/?api=1&query=16.7483398,78.0008302" target="_blank" rel="noopener">🗺️ Open in Google Maps</a></li>
+            <li><a href="https://www.justdial.com/Mahabubnagar/Udaya-Children-Dental-Hospital-Beside-Hashmi-Enterprises-Opposite-Susrutha-People-Hospital-Street-New-Town/9999P8542-8542-211026174606-L7L1_BZDET" target="_blank" rel="noopener">📋 View on JustDial</a></li>
+            <li><a href="tel:8181080108">📞 8181080108</a></li>
+          </ul>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Udaya Children & Dental Hospital location map"
+            src="https://www.google.com/maps?q=16.7483398,78.0008302&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PATIENT REVIEWS ===== -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Patient Reviews</span>
+        <h2>What Families Say</h2>
+        <p class="section-sub">Rated <strong>4.9 / 5</strong> from 78 reviews on JustDial.</p>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid"><!-- injected by JS --></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / CALL NOW ===== -->
+  <section class="section cta-section" id="contact">
+    <div class="container cta-inner">
+      <h2>Need Care Right Now?</h2>
+      <p>Our team is available 24×7. Call us for appointments, consultations, or emergencies.</p>
+      <div class="cta-actions">
+        <a href="tel:8181080108" class="btn btn-primary btn-lg">📞 Call 8181080108</a>
+        <a href="https://wa.me/918181080108" class="btn btn-ghost btn-lg" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <a href="#hero" class="brand">
+          <span class="brand-mark">U</span>
+          <span class="brand-text">Udaya<small>Children &amp; Dental Hospital</small></span>
+        </a>
+        <p class="footer-about">Compassionate pediatric and dental care, open 24 hours a day in Mahabubnagar.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#about">About Doctor</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#timings">Timings</a>
+        <a href="#location">Location</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:8181080108">📞 8181080108</a>
+        <span>📍 New Town, Mahabubnagar, TG 509001</span>
+        <a href="mailto:">✉️ Email us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Udaya Children &amp; Dental Hospital. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating call button -->
+  <a href="tel:8181080108" class="floating-call" aria-label="Call now">📞</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/3d-tilt.js"></script>
+</body>
+</html>
